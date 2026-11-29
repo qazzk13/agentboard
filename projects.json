@@ -1,12 +1,165 @@
 {
-  "generatedAt": "2026-11-29T10:25:00.255273+08:00",
-  "scanTime": "2026-11-29T10:25:00.255273+08:00",
+  "generatedAt": "2026-11-28T10:24:57.297709+08:00",
+  "scanTime": "2026-11-28T10:24:57.297709+08:00",
   "source": "meme-rush CLI, Four.Meme protocol 2004, live fetch",
   "stageCounts": {
     "Migrated": 0,
-    "Finalizing": 0,
-    "New": 0
+    "Finalizing": 9,
+    "New": 9
   },
-  "count": 0,
-  "projects": []
+  "count": 9,
+  "projects": [
+    {
+      "name": "吸氧熊猫",
+      "symbol": "OxyPanda",
+      "contract": "0xdd57e77fa9b6ccedcdf344a78ad69c4a469cffff",
+      "stage": "Finalizing",
+      "progress": "0",
+      "holders": null,
+      "createTime": 1795805306000,
+      "liquidity": null,
+      "marketCap": null,
+      "volume": null,
+      "top10Percent": null,
+      "sniperPercent": null,
+      "audit": "未审计",
+      "flags": [
+        "暂无持有人，极早期"
+      ]
+    },
+    {
+      "name": "REMEMBER BINANCE",
+      "symbol": "REMEMBER",
+      "contract": "0xf5eae6c7ff1b42885ca92cf06f6fd4d921654444",
+      "stage": "Finalizing",
+      "progress": "0",
+      "holders": null,
+      "createTime": 1795803087000,
+      "liquidity": null,
+      "marketCap": null,
+      "volume": null,
+      "top10Percent": null,
+      "sniperPercent": null,
+      "audit": "未审计",
+      "flags": [
+        "暂无持有人，极早期"
+      ]
+    },
+    {
+      "name": "REMEMBER BINANCEA",
+      "symbol": "REMEMBER",
+      "contract": "0x1b0e42ffc018ccf74fcb5dd01cf71d43faf64444",
+      "stage": "Finalizing",
+      "progress": "1.25",
+      "holders": 1,
+      "createTime": 1795803030000,
+      "liquidity": "64.2412042451702",
+      "marketCap": "3212.06",
+      "volume": "32.1206021225851",
+      "top10Percent": "100",
+      "sniperPercent": null,
+      "audit": "未审计",
+      "flags": []
+    },
+    {
+      "name": "Mirus",
+      "symbol": "Mirus ong",
+      "contract": "0x0d4597418f8db8c311047d2521b28b926e46ffff",
+      "stage": "Finalizing",
+      "progress": "0",
+      "holders": 0,
+      "createTime": 1795801147000,
+      "liquidity": null,
+      "marketCap": null,
+      "volume": null,
+      "top10Percent": "100",
+      "sniperPercent": null,
+      "audit": "未审计",
+      "flags": [
+        "暂无持有人，极早期"
+      ]
+    },
+    {
+      "name": "Spencer",
+      "symbol": "SPENCER",
+      "contract": "0x656e9d625334c3356a6f99ab4e113498144b4444",
+      "stage": "Finalizing",
+      "progress": "1.25",
+      "holders": 1,
+      "createTime": 1795795502000,
+      "liquidity": "64.08309149131946",
+      "marketCap": "3204.15",
+      "volume": "32.04154574565973",
+      "top10Percent": "100",
+      "sniperPercent": null,
+      "audit": "未审计",
+      "flags": []
+    },
+    {
+      "name": "Bitcoin",
+      "symbol": "BTC",
+      "contract": "0x6724f3c1bccccf011c04bbaa7dba4d15a4754444",
+      "stage": "Finalizing",
+      "progress": "1.25",
+      "holders": 1,
+      "createTime": 1795792041000,
+      "liquidity": "64.7297842649135",
+      "marketCap": "3297.9",
+      "volume": "242.29979926178837",
+      "top10Percent": "100",
+      "sniperPercent": null,
+      "audit": "未审计",
+      "flags": []
+    },
+    {
+      "name": "Mimzcoin",
+      "symbol": "MIMZ",
+      "contract": "0xda2dbfdf01d5b87cf5f1408ef690fb1b19404444",
+      "stage": "Finalizing",
+      "progress": "1.25",
+      "holders": 1,
+      "createTime": 1795781342000,
+      "liquidity": "64.16494394078606",
+      "marketCap": "3269.13",
+      "volume": "97.46451492472472",
+      "top10Percent": "100",
+      "sniperPercent": null,
+      "audit": "未审计",
+      "flags": []
+    },
+    {
+      "name": "ai word coin",
+      "symbol": "AWCOIN",
+      "contract": "0x8bb6f9db86448aa1e01deaef5e8b8eb5aa8e4444",
+      "stage": "Finalizing",
+      "progress": "0",
+      "holders": 0,
+      "createTime": 1795764456000,
+      "liquidity": "0",
+      "marketCap": "3221.5",
+      "volume": "64.4330890127694",
+      "top10Percent": "100",
+      "sniperPercent": null,
+      "audit": "未审计",
+      "flags": [
+        "暂无持有人，极早期"
+      ]
+    },
+    {
+      "name": "ai word coin",
+      "symbol": "AWCOIN",
+      "contract": "0x70d456841c569d7c7ab812383967c00cb4a74444",
+      "stage": "Finalizing",
+      "progress": "1.25",
+      "holders": 1,
+      "createTime": 1795764452000,
+      "liquidity": "64.4362337277919",
+      "marketCap": "3221.81",
+      "volume": "32.21811686389595",
+      "top10Percent": "100",
+      "sniperPercent": null,
+      "audit": "未审计",
+      "flags": []
+    }
+  ]
 }
