@@ -1,99 +1,12 @@
 {
-  "generatedAt": "2026-12-01T10:23:53.610826+08:00",
-  "scanTime": "2026-12-01T10:23:53.610826+08:00",
+  "generatedAt": "2026-12-02T10:25:10.554606+08:00",
+  "scanTime": "2026-12-02T10:25:10.554606+08:00",
   "source": "meme-rush CLI, Four.Meme protocol 2004, live fetch",
   "stageCounts": {
     "Migrated": 0,
-    "Finalizing": 5,
-    "New": 5
+    "Finalizing": 0,
+    "New": 0
   },
-  "count": 5,
-  "projects": [
-    {
-      "name": "Not Drugs",
-      "symbol": "NDRG",
-      "contract": "0x949abeb66b6154bea1b91977037f79c0dd91ffff",
-      "stage": "Finalizing",
-      "progress": "0",
-      "holders": 0,
-      "createTime": 1796088249000,
-      "liquidity": null,
-      "marketCap": null,
-      "volume": null,
-      "top10Percent": "100",
-      "sniperPercent": null,
-      "audit": "未审计",
-      "flags": [
-        "暂无持有人，极早期"
-      ]
-    },
-    {
-      "name": "Ethereum",
-      "symbol": "ETH",
-      "contract": "0x94b3fbd1ec348a92cf0132db35de49143a424444",
-      "stage": "Finalizing",
-      "progress": "1.25",
-      "holders": 1,
-      "createTime": 1796074111000,
-      "liquidity": "64.2498217447416",
-      "marketCap": "3212.49",
-      "volume": "32.1249108723708",
-      "top10Percent": "100",
-      "sniperPercent": null,
-      "audit": "未审计",
-      "flags": []
-    },
-    {
-      "name": "USDT.Z",
-      "symbol": "USDT.Z",
-      "contract": "0xc62a6e115ecb6a8c79bab4ecbad1edc409774444",
-      "stage": "Finalizing",
-      "progress": "1.25",
-      "holders": 1,
-      "createTime": 1796057224000,
-      "liquidity": "64.4790923866509",
-      "marketCap": "3223.95",
-      "volume": "32.23954619332545",
-      "top10Percent": "100",
-      "sniperPercent": null,
-      "audit": "未审计",
-      "flags": []
-    },
-    {
-      "name": "Jensen AI",
-      "symbol": "JAI",
-      "contract": "0x96733b1ebcce44f7ace0c73c87ef05a360d6ffff",
-      "stage": "Finalizing",
-      "progress": "0",
-      "holders": 0,
-      "createTime": 1796018350000,
-      "liquidity": null,
-      "marketCap": null,
-      "volume": null,
-      "top10Percent": "100",
-      "sniperPercent": null,
-      "audit": "未审计",
-      "flags": [
-        "暂无持有人，极早期"
-      ]
-    },
-    {
-      "name": "Jensen AI",
-      "symbol": "JAI",
-      "contract": "0x587be9b280cb5e32ea647a98554d87133b8affff",
-      "stage": "Finalizing",
-      "progress": "0",
-      "holders": 0,
-      "createTime": 1796017820000,
-      "liquidity": null,
-      "marketCap": null,
-      "volume": null,
-      "top10Percent": "100",
-      "sniperPercent": null,
-      "audit": "未审计",
-      "flags": [
-        "暂无持有人，极早期"
-      ]
-    }
-  ]
+  "count": 0,
+  "projects": []
 }
