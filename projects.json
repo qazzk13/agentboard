@@ -1,12 +1,101 @@
 {
-  "generatedAt": "2026-12-02T10:25:10.554606+08:00",
-  "scanTime": "2026-12-02T10:25:10.554606+08:00",
+  "generatedAt": "2026-12-03T10:24:00.097801+08:00",
+  "scanTime": "2026-12-03T10:24:00.097801+08:00",
   "source": "meme-rush CLI, Four.Meme protocol 2004, live fetch",
   "stageCounts": {
     "Migrated": 0,
-    "Finalizing": 0,
-    "New": 0
+    "Finalizing": 5,
+    "New": 5
   },
-  "count": 0,
-  "projects": []
+  "count": 5,
+  "projects": [
+    {
+      "name": "LUCKYCOIN",
+      "symbol": "LUCKY",
+      "contract": "0xd36436194f49867b21ca5c4f3ae5a28bd4fdffff",
+      "stage": "Finalizing",
+      "progress": "0",
+      "holders": 0,
+      "createTime": 1796258751000,
+      "liquidity": null,
+      "marketCap": null,
+      "volume": null,
+      "top10Percent": "100",
+      "sniperPercent": null,
+      "audit": "未审计",
+      "flags": [
+        "暂无持有人，极早期"
+      ]
+    },
+    {
+      "name": "LUCKYCOIN",
+      "symbol": "LUCKY",
+      "contract": "0x905710c573d6ea1b3c3a32155a36ed536379ffff",
+      "stage": "Finalizing",
+      "progress": "0",
+      "holders": 0,
+      "createTime": 1796258696000,
+      "liquidity": null,
+      "marketCap": null,
+      "volume": null,
+      "top10Percent": "100",
+      "sniperPercent": null,
+      "audit": "未审计",
+      "flags": [
+        "暂无持有人，极早期"
+      ]
+    },
+    {
+      "name": "MOR",
+      "symbol": "MOR",
+      "contract": "0x08dae7ec168cf8f991591cc031ab6b9af318ffff",
+      "stage": "Finalizing",
+      "progress": "0",
+      "holders": 0,
+      "createTime": 1796238392000,
+      "liquidity": null,
+      "marketCap": null,
+      "volume": null,
+      "top10Percent": "100",
+      "sniperPercent": null,
+      "audit": "未审计",
+      "flags": [
+        "暂无持有人，极早期"
+      ]
+    },
+    {
+      "name": "Edward",
+      "symbol": "ED",
+      "contract": "0xdd6448e9ac8fe147d0574dd0db555f00abd2ffff",
+      "stage": "Finalizing",
+      "progress": "0",
+      "holders": 0,
+      "createTime": 1796225289000,
+      "liquidity": null,
+      "marketCap": null,
+      "volume": null,
+      "top10Percent": "100",
+      "sniperPercent": null,
+      "audit": "未审计",
+      "flags": [
+        "暂无持有人，极早期"
+      ]
+    },
+    {
+      "name": "Warren Currency",
+      "symbol": "Warren",
+      "contract": "0xa511be49dbf1da93511a3c53eff6f8aff76b4444",
+      "stage": "Finalizing",
+      "progress": "1.25",
+      "holders": 1,
+      "createTime": 1796219681000,
+      "liquidity": "64.19666098716115",
+      "marketCap": "3209.83",
+      "volume": "32.098330493580576",
+      "top10Percent": "100",
+      "sniperPercent": null,
+      "audit": "未审计",
+      "flags": []
+    }
+  ]
 }
