@@ -1,22 +1,54 @@
 {
-  "generatedAt": "2026-12-04T10:21:55.906219+08:00",
-  "scanTime": "2026-12-04T10:21:55.906219+08:00",
+  "generatedAt": "2026-12-05T10:23:56.674741+08:00",
+  "scanTime": "2026-12-05T10:23:56.674741+08:00",
   "source": "meme-rush CLI, Four.Meme protocol 2004, live fetch",
   "stageCounts": {
     "Migrated": 0,
-    "Finalizing": 9,
-    "New": 9
+    "Finalizing": 4,
+    "New": 4
   },
-  "count": 9,
+  "count": 4,
   "projects": [
     {
-      "name": "OpenGrok",
-      "symbol": "OGROK",
-      "contract": "0xac835c626ab6d5671af5d46843ad9bdcd6944444",
+      "name": "Lily",
+      "symbol": "Lily",
+      "contract": "0x5895b45fa33a5d16e2d6515611a48ea71b784444",
+      "stage": "Finalizing",
+      "progress": "0.00572",
+      "holders": 1,
+      "createTime": 1796406007000,
+      "liquidity": "0.2874282490024312",
+      "marketCap": "3140.72",
+      "volume": "0.1437141245012156",
+      "top10Percent": "100",
+      "sniperPercent": null,
+      "audit": "未审计",
+      "flags": []
+    },
+    {
+      "name": "Binance AI PRO",
+      "symbol": "BAI",
+      "contract": "0x3a2f3612cda8d567b7ff285fa9a970a5cb374444",
+      "stage": "Finalizing",
+      "progress": "1.25",
+      "holders": 1,
+      "createTime": 1796403898000,
+      "liquidity": "63.1678754954144",
+      "marketCap": "3218.02",
+      "volume": "96.55315310792884",
+      "top10Percent": "100",
+      "sniperPercent": null,
+      "audit": "未审计",
+      "flags": []
+    },
+    {
+      "name": "W Age of Sigmar",
+      "symbol": "$WAge of Sigmar",
+      "contract": "0x0c8abdb04b026ec92f196d6a435c76e8a2f94444",
       "stage": "Finalizing",
       "progress": "0",
       "holders": 0,
-      "createTime": 1796350412000,
+      "createTime": 1796352089000,
       "liquidity": null,
       "marketCap": null,
       "volume": null,
@@ -28,139 +60,13 @@
       ]
     },
     {
-      "name": "CokePanda",
-      "symbol": "CPANDA",
-      "contract": "0x036f6c984c6fcb431bab9f177935416a1fbd4444",
+      "name": "W Age of Sigmar coin",
+      "symbol": "$CoinWAS",
+      "contract": "0xbbefa61ead69c5cf65db32adae431117b9c04444",
       "stage": "Finalizing",
       "progress": "0",
       "holders": 0,
-      "createTime": 1796349844000,
-      "liquidity": null,
-      "marketCap": null,
-      "volume": null,
-      "top10Percent": "100",
-      "sniperPercent": null,
-      "audit": "未审计",
-      "flags": [
-        "暂无持有人，极早期"
-      ]
-    },
-    {
-      "name": "GlobalWarming",
-      "symbol": "$HEAT",
-      "contract": "0xad95ca1991a6874daec9ce62d1c58884334b4444",
-      "stage": "Finalizing",
-      "progress": "0",
-      "holders": 0,
-      "createTime": 1796347648000,
-      "liquidity": null,
-      "marketCap": null,
-      "volume": null,
-      "top10Percent": "100",
-      "sniperPercent": null,
-      "audit": "未审计",
-      "flags": [
-        "暂无持有人，极早期"
-      ]
-    },
-    {
-      "name": "Snowdoge",
-      "symbol": "Sndo",
-      "contract": "0xff00315a9a6c8cf501bd2b3c1dbeafc60fe64444",
-      "stage": "Finalizing",
-      "progress": "0",
-      "holders": 0,
-      "createTime": 1796347580000,
-      "liquidity": null,
-      "marketCap": null,
-      "volume": null,
-      "top10Percent": "100",
-      "sniperPercent": null,
-      "audit": "未审计",
-      "flags": [
-        "暂无持有人，极早期"
-      ]
-    },
-    {
-      "name": "mewmory",
-      "symbol": "mewy",
-      "contract": "0xe99e04b9ff70a60ef2bc06958d104c21b5e44444",
-      "stage": "Finalizing",
-      "progress": "0",
-      "holders": null,
-      "createTime": 1796346975000,
-      "liquidity": null,
-      "marketCap": null,
-      "volume": null,
-      "top10Percent": null,
-      "sniperPercent": null,
-      "audit": "未审计",
-      "flags": [
-        "暂无持有人，极早期"
-      ]
-    },
-    {
-      "name": "ReserveGuru",
-      "symbol": "$RGuru",
-      "contract": "0x24f02f5671184aa1531a55777770eec34bd64444",
-      "stage": "Finalizing",
-      "progress": "0",
-      "holders": 0,
-      "createTime": 1796345136000,
-      "liquidity": null,
-      "marketCap": null,
-      "volume": null,
-      "top10Percent": "100",
-      "sniperPercent": null,
-      "audit": "未审计",
-      "flags": [
-        "暂无持有人，极早期"
-      ]
-    },
-    {
-      "name": "ReserveGuru",
-      "symbol": "$Rguru",
-      "contract": "0x1a16acb5c68fc2b07545d052eacdcf7c79e64444",
-      "stage": "Finalizing",
-      "progress": "0",
-      "holders": 0,
-      "createTime": 1796344814000,
-      "liquidity": null,
-      "marketCap": null,
-      "volume": null,
-      "top10Percent": "100",
-      "sniperPercent": null,
-      "audit": "未审计",
-      "flags": [
-        "暂无持有人，极早期"
-      ]
-    },
-    {
-      "name": "ReserveGuru",
-      "symbol": "$Rguru",
-      "contract": "0xc87fe82161f09d3cd7b35fcdb02215ff79084444",
-      "stage": "Finalizing",
-      "progress": "0",
-      "holders": 0,
-      "createTime": 1796344798000,
-      "liquidity": null,
-      "marketCap": null,
-      "volume": null,
-      "top10Percent": "100",
-      "sniperPercent": null,
-      "audit": "未审计",
-      "flags": [
-        "暂无持有人，极早期"
-      ]
-    },
-    {
-      "name": "龙行大运",
-      "symbol": "001",
-      "contract": "0x1b47043790d71ebc2e9d88672a754eebeac1ffff",
-      "stage": "Finalizing",
-      "progress": "0",
-      "holders": 0,
-      "createTime": 1796287699000,
+      "createTime": 1796351891000,
       "liquidity": null,
       "marketCap": null,
       "volume": null,
